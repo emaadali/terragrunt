@@ -1,4 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
 
-Sitemap: https://terragrunt.gruntwork.io/sitemap-index.xml
+Sitemap: https://terragrunt-five.vercel.app/sitemap-index.xml
