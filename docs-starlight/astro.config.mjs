@@ -92,7 +92,7 @@ export const sidebar = [
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://terragrunt.gruntwork.io",
+  site: "https://terragrunt-five.vercel.app",
   output: isVercel ? "server" : "static",
   adapter: isVercel
     ? vercel({
